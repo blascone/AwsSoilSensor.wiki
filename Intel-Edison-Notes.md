@@ -17,3 +17,13 @@ opkg update
 opkg install tar
 ```
 Install node 6.*.* that is compatible with cylon js modules
+
+
+
+### Installing on Intel 32bit Yocto based opkg image
+
+```
+echo "src mraa-upm http://iotdk.intel.com/repos/3.5/intelgalactic/opkg/i586" > /etc/opkg/mraa-upm.conf
+opkg update
+opkg install mraa
+```
