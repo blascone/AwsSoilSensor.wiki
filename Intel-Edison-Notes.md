@@ -8,3 +8,12 @@ One thing that they don't tell you: CONNECT BOTH EDISON'S USB PORTS TO YOUR PC !
 
 ### configuring wifi
 Before running the command *configure_edison --wifi*, disable the usb connection with the command *ifconfig usb0 down*
+
+
+### Installing NVM
+before installing NVM:
+```
+opkg update
+opkg install tar
+```
+Install node 6.*.* that is compatible with cylon js modules
