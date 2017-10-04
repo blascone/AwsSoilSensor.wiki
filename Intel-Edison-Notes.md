@@ -1,4 +1,4 @@
-# INTEL EDISON NOTES
+This is a collection of notes of all the problems I encountered and of my considerations regarding Intel Edison board.
 
 ### Flashing your edison board
 
